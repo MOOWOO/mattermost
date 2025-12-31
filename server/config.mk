@@ -26,3 +26,6 @@ LDAP_DATA ?= test
 
 # Mock the CWS.
 MM_ENABLE_CWS_MOCK ?= false
+
+# Team Edition only (no enterprise repo)
+BUILD_TAGS = production
